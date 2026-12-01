@@ -7,6 +7,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -334,7 +335,7 @@ PluginComponent {
                 Layout.alignment: Qt.AlignVCenter
             }
 
-            DankIcon {
+            DIcon {
                 name: root.errorMessage !== "" ? "warning" : (root.nipeActive ? "shield" : "security")
                 size: Theme.iconSize - 6
                 visible: !root.isActionRunning && !root.isManualRefreshing
@@ -377,7 +378,7 @@ PluginComponent {
                 Layout.alignment: Qt.AlignHCenter
             }
 
-            DankIcon {
+            DIcon {
                 name: root.errorMessage !== "" ? "warning" : (root.nipeActive ? "shield" : "security")
                 size: Theme.iconSize - 8
                 visible: !root.isActionRunning && !root.isManualRefreshing
@@ -414,7 +415,7 @@ PluginComponent {
                 Row {
                     spacing: Theme.spacingXS
 
-                    DankActionButton {
+                    DActionButton {
                         iconName: "refresh"
                         iconColor: Theme.surfaceVariantText
                         buttonSize: Theme.iconSize
@@ -466,7 +467,7 @@ PluginComponent {
                                 Layout.alignment: Qt.AlignVCenter
                             }
 
-                            DankIcon {
+                            DIcon {
                                 name: root.nipeActive ? "verified_user" : (root.errorMessage !== "" ? "error" : "security")
                                 size: Theme.iconSizeLarge
                                 visible: !root.isActionRunning
@@ -546,7 +547,7 @@ PluginComponent {
                                 anchors.margins: Theme.spacingS
                                 spacing: Theme.spacingS
 
-                                DankIcon {
+                                DIcon {
                                     id: lanIcon
                                     name: "lan"
                                     size: Theme.iconSize - 2
@@ -586,7 +587,7 @@ PluginComponent {
                                     }
                                 }
 
-                                DankButton {
+                                DButton {
                                     id: copyBtn
                                     text: root.ipCopiedJustNow ? "Copied" : "Copy"
                                     iconName: root.ipCopiedJustNow ? "check" : "content_copy"
@@ -616,7 +617,7 @@ PluginComponent {
                         RowLayout {
                             spacing: Theme.spacingS
 
-                            DankIcon {
+                            DIcon {
                                 name: "error"
                                 size: Theme.iconSize
                                 color: Theme.error
@@ -660,7 +661,7 @@ PluginComponent {
                         spacing: Theme.spacingS
                         property real btnWidth: (width - spacing * 2) / 3
 
-                        DankButton {
+                        DButton {
                             text: root.isActionRunning && root.statusText === "Starting..." ? "Starting…" : "Start"
                             iconName: "play_arrow"
                             width: actionRow.btnWidth
@@ -668,7 +669,7 @@ PluginComponent {
                             onClicked: root.executeControl("start")
                         }
 
-                        DankButton {
+                        DButton {
                             text: root.isActionRunning && root.statusText === "Stopping..." ? "Stopping…" : "Stop"
                             iconName: "stop"
                             width: actionRow.btnWidth
@@ -676,7 +677,7 @@ PluginComponent {
                             onClicked: root.executeControl("stop")
                         }
 
-                        DankButton {
+                        DButton {
                             text: root.isActionRunning && root.statusText === "Restarting..." ? "Restarting…" : "Restart"
                             iconName: "refresh"
                             width: actionRow.btnWidth
@@ -692,7 +693,7 @@ PluginComponent {
                     width: parent.width
                     spacing: Theme.spacingS
 
-                    DankIcon {
+                    DIcon {
                         id: folderIcon
                         name: root.nipeReady ? "folder" : "warning"
                         size: Theme.iconSize - 6
@@ -717,7 +718,7 @@ PluginComponent {
                         Layout.alignment: Qt.AlignVCenter
                     }
 
-                    DankButton {
+                    DButton {
                         id: refreshBtn
                         iconName: "refresh"
                         onClicked: root.refreshStatus(true)
