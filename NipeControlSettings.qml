@@ -5,6 +5,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -49,7 +50,7 @@ PluginSettings {
             RowLayout {
                 spacing: Theme.spacingS
 
-                DankIcon {
+                DIcon {
                     name: "tune"
                     size: Theme.iconSize
                     color: Theme.primary
@@ -109,7 +110,7 @@ PluginSettings {
             RowLayout {
                 spacing: Theme.spacingS
 
-                DankIcon {
+                DIcon {
                     name: "toggle_on"
                     size: Theme.iconSize
                     color: Theme.primary
@@ -166,7 +167,7 @@ PluginSettings {
             RowLayout {
                 spacing: Theme.spacingS
 
-                DankIcon {
+                DIcon {
                     name: "verified_user"
                     size: Theme.iconSize
                     color: Theme.primary
@@ -257,7 +258,7 @@ PluginSettings {
             RowLayout {
                 spacing: Theme.spacingS
 
-                DankIcon {
+                DIcon {
                     name: "lightbulb"
                     size: Theme.iconSize
                     color: Theme.warning
@@ -302,7 +303,7 @@ PluginSettings {
             RowLayout {
                 spacing: Theme.spacingS
 
-                DankIcon {
+                DIcon {
                     name: "extension"
                     size: Theme.iconSize
                     color: Theme.primary
